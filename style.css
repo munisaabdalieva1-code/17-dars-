@@ -1,0 +1,13 @@
+h1 {
+    background-color: red;
+    text-align: center;
+}
+p {
+    color: blue;
+}
+span {
+    color: green;
+}
+table {
+    border-collapse: collapse;
+}
